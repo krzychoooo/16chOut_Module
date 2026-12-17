@@ -1,4 +1,4 @@
-# 16chOut
+# 16chOut Module
 ## General information about the module.
 
 This module is based on ISO1540, TCA6416A, ULN2803 chips.
