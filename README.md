@@ -13,6 +13,8 @@ This module is based on ISO1540, TCA6416A, ULN2803 chips.
 * All outputs and power connections are located on a single edge, enabling vertical mounting on the target PCB (minimizing PCB footprint).
 * I2C input pins are compatible with popular XH2.54 connectors.
 
+## KiCad Lib
+[KicadLibrary](https://github.com/krzychoooo/KicadLibrary)   
 Kicad symbol:   
 <picture><img src="img/16chOut_symbol.PNG" style="border: 4px solid grey"></picture>   
 Example use:   
